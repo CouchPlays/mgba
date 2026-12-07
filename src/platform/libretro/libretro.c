@@ -1412,3 +1412,8 @@ static int32_t _readGyroZ(struct mRotationSource* source) {
 	UNUSED(source);
 	return gyroZ;
 }
+
+/* Couch Plays libretro host: accessor for core/libretro/cores/mgba.c (appended at build time by
+ * core/libretro/build.sh; this is the only change to mGBA's sources, published with the build in
+ * pkg/mgba/modified-src/). Licensed under the MPL-2.0 like the file it is appended to. */
+struct mCore *lr_mgba_core(void) { return core; }
